@@ -23,7 +23,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Welcome to my page! I'm an applied microeconomist specializing in causal inference.  I hold an M.S. in Economics from San Diego State University and have research experience across crime, education, agricultural production, and health. Ultimately, I'm curious to understand how things are connceted and how to explain these relationships using economics.
+Welcome to my page! I'm a quantitative researcher specializing in causal inference.  I hold an M.S. in Economics from San Diego State University and have research experience across crime, education, agricultural production, and health economics. Ultimately, I'm curious to understand how things are connected and how to explain these relationships using economics.
 
 In my spare time I enjoy playing soccer, rewatching seasons of "The Great British Bake Off", and learning new recipes.  
 
